@@ -1,0 +1,15 @@
+{
+  "name": "smart-office-ai-backend",
+  "version": "1.0.0",
+  "description": "Backend for the Smart Office AI SOP assistant",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.1"
+  }
+}
